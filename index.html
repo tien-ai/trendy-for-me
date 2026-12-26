@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Trendy for me</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Trendy for me">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#1b0f0d" media="(prefers-color-scheme:dark)">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0f0d);--ink:light-dark(#23110d,#ffeee8);--dim:light-dark(#6d5049,#cfaea5);--line:light-dark(#efd9d2,#46302b);--hot:light-dark(#e8380d,#c42c07);--link:light-dark(#b82a06,#ff9a7a);--pink:light-dark(#ffe1da,#3a1d17);--sun:#ffd43b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+header .w{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding-block:14px}
+h1{margin:0;font-size:32px;line-height:1.05;font-weight:800;letter-spacing:-.03em;color:var(--link)}
+label{font-size:14px;color:var(--dim)}
+select,input,nav button{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:0 12px}
+label select{margin-left:8px;color:var(--ink)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+nav .w{display:flex;flex-wrap:wrap;gap:8px;padding-block:14px}
+nav button{cursor:pointer;font-weight:500}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav input{flex:1 1 200px}
+h2{margin:0;line-height:1.15;font-weight:800;letter-spacing:-.02em;text-wrap:balance;overflow-wrap:break-word}
+h3{margin:16px 0 2px;font-size:15px;font-weight:700}
+p{margin:0;max-width:68ch}
+.meta{font-size:14px;margin-bottom:8px}
+.lead{background:var(--hot);color:#fff}
+.lead .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(24px,4vw,52px)}
+.lead h2{font-size:clamp(32px,4.4vw,50px);line-height:1.08}
+svg{display:block;width:100%;height:auto}
+.src{margin-top:14px;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 16px}
+.src a{color:var(--link);padding-block:6px}.lead .src a{color:#fff}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(20px,4vw,48px);padding-block:clamp(28px,4vw,56px)}
+.list article>div{background:var(--pink);margin-bottom:16px}
+.list svg{max-height:230px}
+.list h2{font-size:clamp(23px,2.4vw,29px)}
+.list .meta{color:var(--dim)}
+#msg{padding-block:64px;font-size:18px}
+footer{background:var(--pink)}footer .w{padding-block:28px;font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:640px){.lead .w,.list{grid-template-columns:minmax(0,1fr)}.lead svg{max-height:230px}}
+label select{font-size:16px}body{padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}footer{padding-bottom:env(safe-area-inset-bottom)}
+figure{margin:0}figure img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}figcaption{font-size:13px;padding:6px 0;color:var(--dim);background:var(--bg)}.lead figcaption{color:#fff;background:none}
+details{margin-top:14px}summary{cursor:pointer;font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:6px;background:var(--ink);color:var(--bg);list-style:none}summary::-webkit-details-marker{display:none}.lead summary{background:#fff;color:#a32806}details p{margin-top:12px}
+</style></head><body>
+<header><div class="w"><h1>Trendy for me</h1><label for="day">Số ngày<select id="day"></select></label></div></header>
+<main>
+<section class="lead" id="lead" hidden></section>
+<nav aria-label="Lọc trend"><div class="w" id="nav"><button data-c="">Tất cả</button><button data-c="VN">Việt Nam</button><button data-c="KR">Hàn Quốc</button><button data-c="CN">Trung Quốc</button><input id="q" type="search" placeholder="Tìm trong mọi số báo" aria-label="Tìm trong mọi số báo"></div></nav>
+<div class="w"><p id="msg" role="status">Đang mở số báo mới nhất…</p><div class="list" id="list" hidden></div></div>
+</main>
+<footer><div class="w"><p id="note"></p><p>Mỗi số chọn 5 trend từ báo chí và bảng xếp hạng công khai. Thứ tự là lựa chọn biên tập, không phải số liệu chính thức của Threads, TikTok hay Facebook.</p></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i), esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const place={VN:'Việt Nam',KR:'Hàn Quốc',CN:'Trung Quốc'};
+// Hình minh họa: mỗi trend chọn một khóa trong bảng này qua trường "art"
+const art={
+food:`<path d="M150 62q-16-18 0-34t0-26M200 62q-16-18 0-34t0-26M250 62q-16-18 0-34t0-26" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M70 116h260l-26 92q-6 20-28 20H124q-22 0-28-20z" fill="#5b2a20"/><path d="M200 116h130l-26 92q-6 20-28 20h-76z" fill="#43190f"/><ellipse cx="200" cy="114" rx="138" ry="38" fill="#d9b9a8"/><ellipse cx="200" cy="112" rx="122" ry="29" fill="#b51f0b"/><path d="M200 83v58q122 0 122-29t-122-29" fill="#ffe9b0"/><g fill="#ff9d94" stroke="#e2776e" stroke-width="3"><rect x="112" y="92" width="50" height="26" rx="6" transform="rotate(-9 137 105)"/><rect x="224" y="98" width="54" height="26" rx="6" transform="rotate(8 251 111)"/></g><path d="M372 20 250 104M386 34 262 112" stroke="#ffd43b" stroke-width="8" stroke-linecap="round"/>`,
+music:`<g stroke="#5b2a20" stroke-width="4"><path d="M20 70h360M20 98h360M20 126h360M20 154h360M20 182h360"/></g><g fill="#23110d"><ellipse cx="104" cy="182" rx="24" ry="17" transform="rotate(-18 104 182)"/><ellipse cx="204" cy="154" rx="24" ry="17" transform="rotate(-18 204 154)"/><path d="M120 60h8v118h-8zM220 34h8v116h-8zM120 60 228 34v26L120 86z"/></g><rect x="268" y="78" width="96" height="96" rx="10" fill="#ffd43b"/><text x="316" y="142" text-anchor="middle" font-size="44" font-weight="800" fill="#23110d" font-family="Be Vietnam Pro,sans-serif">C+4</text>`,
+love:`<path d="M0 240V196q100-40 200-8t200-6v58z" fill="#5b2a20"/><path d="M200 196C90 130 98 40 154 40q34 0 46 34 12-34 46-34c56 0 64 90-46 156z" fill="#ff6b57"/><path d="M200 196V74q12-34 46-34c56 0 64 90-46 156z" fill="#d9331a"/><g fill="none" stroke="#ffd43b" stroke-width="11"><circle cx="178" cy="150" r="36"/><circle cx="224" cy="150" r="36"/></g><g fill="#fff"><circle cx="60" cy="60" r="7"/><circle cx="336" cy="46" r="9"/><circle cx="352" cy="124" r="6"/><circle cx="44" cy="136" r="8"/></g>`,
+fruit:`<ellipse cx="200" cy="214" rx="140" ry="14" fill="#5b2a20" opacity=".35"/><ellipse cx="200" cy="126" rx="138" ry="88" fill="#2f8f46"/><path d="M200 38c76 0 138 39 138 88s-62 88-138 88c40-20 60-50 60-88s-20-68-60-88" fill="#21703a"/><g fill="none" stroke="#14502a" stroke-width="9"><path d="M112 60q-46 66 0 132M288 60q46 66 0 132"/></g><g fill="none" stroke="#ffd43b" stroke-width="8"><path d="M172 40q-16 86 0 172M188 39q-10 87 0 174M212 39q10 87 0 174M228 40q16 86 0 172"/></g><path d="M200 30l-12 40 18 18-16 30 20 22" fill="none" stroke="#ff5a47" stroke-width="10"/><path d="M130 30 112 4M270 30l18-26M200 22V2" stroke="#ff5a47" stroke-width="9" stroke-linecap="round"/>`,
+stage:`<path d="M80 0 10 200h130zM320 0l70 200H260zM200 0l-70 200h140z" fill="#ffd43b" opacity=".55"/><path d="M0 196h400v44H0z" fill="#5b2a20"/><g fill="#23110d"><circle cx="120" cy="112" r="15"/><path d="M100 132h40l8 64H92z"/><circle cx="200" cy="92" r="17"/><path d="M177 114h46l9 82h-64z"/><circle cx="280" cy="112" r="15"/><path d="M260 132h40l8 64h-56z"/></g><g fill="#fff"><circle cx="40" cy="206" r="10"/><circle cx="92" cy="216" r="10"/><circle cx="150" cy="208" r="10"/><circle cx="212" cy="218" r="10"/><circle cx="270" cy="208" r="10"/><circle cx="330" cy="217" r="10"/><circle cx="374" cy="206" r="10"/></g>`,
+film:`<path d="M60 88h280v130H60z" fill="#23110d"/><path d="m56 74 276-50 8 40L64 112z" fill="#fff"/><path d="m56 74 46-8 32 32-70 14zM150 57l48-9 32 33-48 8zM246 40l48-9 32 33-48 8z" fill="#5b2a20"/><path d="m172 124 66 34-66 34z" fill="#ffd43b"/>`,
+fashion:`<path d="M168 30q32 30 64 0l22 14-16 54 62 120H100l62-120-16-54z" fill="#ff6b57"/><path d="M200 45q18 0 32-15l22 14-16 54 62 120H200z" fill="#d9331a"/><path d="M160 98h80v14h-80z" fill="#ffd43b"/>`,
+game:`<path d="M110 70h180q70 0 82 92c6 50-44 62-70 18l-12-20H110l-12 20c-26 44-76 32-70-18q12-92 82-92z" fill="#23110d"/><path d="M96 100h20v18h18v20h-18v18H96v-18H78v-20h18z" fill="#fff"/><circle cx="286" cy="112" r="13" fill="#ff6b57"/><circle cx="314" cy="138" r="13" fill="#ffd43b"/>`,
+chat:`<path d="M40 30h220q18 0 18 18v80q0 18-18 18H120l-44 38v-38H40q-18 0-18-18V48q0-18 18-18z" fill="#fff"/><path d="M180 92h170q18 0 18 18v66q0 18-18 18h-10v34l-38-34H180q-18 0-18-18v-66q0-18 18-18z" fill="#5b2a20"/><g fill="#ff6b57"><circle cx="80" cy="82" r="11"/><circle cx="116" cy="82" r="11"/></g><g fill="#ffd43b"><circle cx="226" cy="143" r="12"/><circle cx="266" cy="143" r="12"/><circle cx="306" cy="143" r="12"/></g>`
+};
+const draw0=t=>`<svg viewBox="0 0 400 240" role="img" aria-label="Minh họa: ${esc(t.title)}">${Object.hasOwn(art,t.art)?art[t.art]:art.chat}</svg>`;
+// Có ảnh của bài báo thì dùng ảnh; ảnh lỗi thì quay về hình vẽ
+const pic=t=>{const src=/^https:\/\//.test(t.image||'')?t.image:'';return src?`<figure data-art="${esc(t.art)}"><img src="${esc(src)}" alt="${esc(t.title)}" referrerpolicy="no-referrer"><figcaption>Ảnh: ${esc(t.imageCredit||'theo bài gốc')}</figcaption></figure>`:draw0(t)};
+document.addEventListener('error',e=>{const f=e.target.closest?.('figure');if(f)f.outerHTML=draw0({art:f.dataset.art,title:e.target.alt})},true);
+const foreign=s=>!/^https:\/\/([\w-]+\.)*[\w-]+\.vn\//.test(s.url);
+const links=s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${foreign(s)?'Bài gốc (tiếng nước ngoài): ':''}${esc(s.name)}</a>`;
+const text=(t,day)=>`<p class="meta">${esc([place[t.country],...(t.platforms||[]),t.type,day&&vn(day)].filter(Boolean).join(' · '))}</p><h2>${esc(t.title)}</h2><h3>Nó là gì?</h3><p>${esc(t.what)}</p><h3>Vì sao giới trẻ bàn tán?</h3><p>${esc(t.why)}</p>${t.idea?`<h3>Gợi ý content và kinh doanh</h3><p>${esc(t.idea)}</p>`:''}${t.detail?`<details><summary>Đọc đầy đủ bằng tiếng Việt</summary>${String(t.detail).split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join('')}</details>`:''}<p class="src">${(t.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(links).join('')}</p>`;
+const vn=d=>String(d).split('-').reverse().join('/');
+let eds=[],s={c:'',q:'',d:''},ready=false;
+const draw=()=>{
+  document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===s.c));
+  if(!ready)return;
+  const ed=eds.find(e=>e.date===s.d)||eds[0], q=s.q.trim().toLowerCase();
+  $('day').innerHTML=eds.map(e=>`<option value="${esc(e.date)}">${esc(vn(e.date))}</option>`).join('');
+  if(ed)$('day').value=ed.date;
+  $('note').textContent=ed?.note||'';
+  let rows=(q?eds:ed?[ed]:[]).flatMap(e=>(e.trends||[]).map(t=>({t,day:q?e.date:''})));
+  rows=rows.filter(({t})=>(!s.c||t.country===s.c)&&(!q||[t.title,t.what,t.why,t.idea,t.detail,t.type,...(t.platforms||[])].join(' ').toLowerCase().includes(q)));
+  const top=!q&&!s.c&&rows.length?rows.shift():null;
+  $('lead').hidden=!top; if(top)$('lead').innerHTML=`<div class="w"><div>${pic(top.t)}</div><div>${text(top.t)}</div></div>`;
+  $('list').hidden=!rows.length;
+  $('list').innerHTML=rows.map(r=>`<article><div>${pic(r.t)}</div>${text(r.t,r.day)}</article>`).join('');
+  $('msg').hidden=!!(top||rows.length);
+  $('msg').textContent=eds.length?'Không có trend nào khớp. Thử bỏ bộ lọc hoặc đổi từ khóa.':'Chưa có số báo nào. Số đầu tiên sẽ hiện ở đây sau lần cập nhật tới.';
+};
+$('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b){s.c=b.dataset.c;draw()}});
+$('q').addEventListener('input',e=>{s.q=e.target.value;draw()});
+$('day').addEventListener('change',e=>{s.d=e.target.value;s.q=$('q').value='';draw()});
+const load=async()=>{
+  try{
+    const r=await fetch('editions.json',{cache:'no-store'});
+    if(!r.ok)throw 0;
+    const all=await r.json(), same=JSON.stringify(all)===JSON.stringify(eds);
+    // Có số mới thì nhảy về số mới nhất
+    if(all[0]?.date!==eds[0]?.date)s.d='';
+    eds=all;if(!ready||!same){ready=true;draw()}
+  }catch{if(!ready)$('msg').textContent='Chưa tải được tin. Hãy kiểm tra mạng rồi mở lại app.'}
+};
+draw();load();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+navigator.serviceWorker?.register('sw.js').catch(()=>{});
+}
+</script></body></html>
