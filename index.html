@@ -48,6 +48,7 @@ footer{background:var(--pink)}footer .w{padding-block:28px;font-size:14px}
 label select{font-size:16px}body{padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}footer{padding-bottom:env(safe-area-inset-bottom)}
 figure{margin:0}figure img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}figcaption{font-size:13px;padding:6px 0;color:var(--dim);background:var(--bg)}.lead figcaption{color:#fff;background:none}
 details{margin-top:14px}summary{cursor:pointer;font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:6px;background:var(--ink);color:var(--bg);list-style:none}summary::-webkit-details-marker{display:none}.lead summary{background:#fff;color:#a32806}details p{margin-top:12px}
+details h3{margin-top:18px}.pre{white-space:pre-line}details+details{margin-top:10px}.copy{font:inherit;font-weight:700;cursor:pointer;min-height:44px;margin-top:12px;padding:0 16px;border-radius:6px;border:1px solid currentColor;background:none;color:inherit}
 </style></head><body>
 <header><div class="w"><h1>Trendy for me</h1><label for="day">Số ngày<select id="day"></select></label></div></header>
 <main>
@@ -78,7 +79,9 @@ const pic=t=>{const src=/^https:\/\//.test(t.image||'')?t.image:'';return src?`<
 document.addEventListener('error',e=>{const f=e.target.closest?.('figure');if(f)f.outerHTML=draw0({art:f.dataset.art,title:e.target.alt})},true);
 const foreign=s=>!/^https:\/\/([\w-]+\.)*[\w-]+\.vn\//.test(s.url);
 const links=s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${foreign(s)?'Bài gốc (tiếng nước ngoài): ':''}${esc(s.name)}</a>`;
-const text=(t,day)=>`<p class="meta">${esc([place[t.country],...(t.platforms||[]),t.type,day&&vn(day)].filter(Boolean).join(' · '))}</p><h2>${esc(t.title)}</h2><h3>Nó là gì?</h3><p>${esc(t.what)}</p><h3>Vì sao giới trẻ bàn tán?</h3><p>${esc(t.why)}</p>${t.idea?`<h3>Gợi ý content và kinh doanh</h3><p>${esc(t.idea)}</p>`:''}${t.detail?`<details><summary>Đọc đầy đủ bằng tiếng Việt</summary>${String(t.detail).split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join('')}</details>`:''}<p class="src">${(t.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(links).join('')}</p>`;
+const li=l=>l?`<details><summary>Bài đăng LinkedIn</summary><p class="pre">${esc(l.post)}</p><button class="copy">Chép bài này</button><h3>Cách lấy insight của riêng bạn</h3><p class="pre">${esc(l.insight)}</p><h3>Lưu ý trước khi đăng</h3><p class="pre">${esc(l.note)}</p></details>`:'';
+document.addEventListener('click',async e=>{const b=e.target.closest('.copy');if(!b)return;const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.textContent);b.textContent='Đã chép'}catch{getSelection().selectAllChildren(p);b.textContent='Đã chọn chữ, hãy bấm Sao chép'}});
+const text=(t,day)=>`<p class="meta">${esc([place[t.country],...(t.platforms||[]),t.type,day&&vn(day)].filter(Boolean).join(' · '))}</p><h2>${esc(t.title)}</h2><h3>Nó là gì?</h3><p>${esc(t.what)}</p><h3>Vì sao giới trẻ bàn tán?</h3><p>${esc(t.why)}</p>${t.idea?`<h3>Gợi ý content và kinh doanh</h3><p>${esc(t.idea)}</p>`:''}${t.detail?`<details><summary>Đọc đầy đủ bằng tiếng Việt</summary>${String(t.detail).split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join('')}</details>`:''}${li(t.li)}<p class="src">${(t.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(links).join('')}</p>`;
 const vn=d=>String(d).split('-').reverse().join('/');
 let eds=[],s={c:'',q:'',d:''},ready=false;
 const draw=()=>{
@@ -88,8 +91,8 @@ const draw=()=>{
   $('day').innerHTML=eds.map(e=>`<option value="${esc(e.date)}">${esc(vn(e.date))}</option>`).join('');
   if(ed)$('day').value=ed.date;
   $('note').textContent=ed?.note||'';
-  let rows=(q?eds:ed?[ed]:[]).flatMap(e=>(e.trends||[]).map(t=>({t,day:q?e.date:''})));
-  rows=rows.filter(({t})=>(!s.c||t.country===s.c)&&(!q||[t.title,t.what,t.why,t.idea,t.detail,t.type,...(t.platforms||[])].join(' ').toLowerCase().includes(q)));
+  let rows=(q?eds:ed?[ed]:[]).flatMap(e=>(e.trends||[]).map((t,i)=>({t:{...t,li:(e.linkedin||[]).find(x=>x.trend===i+1)},day:q?e.date:''})));
+  rows=rows.filter(({t})=>(!s.c||t.country===s.c)&&(!q||[t.title,t.what,t.why,t.idea,t.detail,t.li?.post,t.type,...(t.platforms||[])].join(' ').toLowerCase().includes(q)));
   const top=!q&&!s.c&&rows.length?rows.shift():null;
   $('lead').hidden=!top; if(top)$('lead').innerHTML=`<div class="w"><div>${pic(top.t)}</div><div>${text(top.t)}</div></div>`;
   $('list').hidden=!rows.length;

@@ -1,6 +1,32 @@
 [
    {
       "date" : "2026-12-27",
+      "linkedin" : [
+         {
+            "insight" : "1. Mở Google Trends, chọn Việt Nam, so 3 món từng hot trong 12 tháng qua.\n2. Ghi lại tháng đạt đỉnh và số tuần để giảm còn một nửa.\n3. Hỏi 3 đến 5 chủ quán xem tháng nào bán chạy nhất, rồi so với tháng được tìm nhiều nhất.\n4. Insight nằm ở khoảng lệch giữa hai mốc đó.",
+            "note" : "Con số trên là của hai món ở Hàn, đừng viết như quy luật cho Việt Nam. Google Trends cho biết mức quan tâm tương đối, không phải số người mua.",
+            "post" : "Khi cả mạng đang nói về một món ăn, còn kịp để bắt đầu bán không?\n\nMoney Today và Embrain phân tích 14 món tráng miệng nổi ở Hàn Quốc năm 2026. Với bánh quy dẻo Dubai và bánh gạo bơ:\n• Một tháng sau đỉnh, lượt tìm kiếm giảm hơn 60%\n• Cũng đúng lúc đó, doanh số mới lên cao nhất\n• Hai tháng sau, doanh số giảm hơn 70%\n\nĐiều mình rút ra: doanh số đang tăng chưa chắc là tín hiệu nên mở rộng. Với sản phẩm theo trend, nó có thể là lúc sự tò mò đã chuyển sang món khác.\n\nNếu làm sản phẩm F&B, mình sẽ theo dõi lượt tìm kiếm và doanh số cạnh nhau, và đặt sẵn điểm dừng nhập hàng ngay từ đầu.\n\nTheo bạn, món nào ở Việt Nam đang ở giai đoạn này?\n\nNguồn: Money Today, 12/2026\n#MarketResearch #ConsumerInsights #FnB",
+            "trend" : 1
+         },
+         {
+            "insight" : "1. Chọn 2 quán trà mới mở gần bạn, đếm khách cùng khung giờ vào tuần 1, tuần 4 và tuần 8.\n2. Hỏi ngắn 10 khách: đây là lần thứ mấy, vì sao quay lại?\n3. Ước tính số ly cần bán mỗi ngày để đủ tiền thuê, lương và nguyên liệu.\n4. Insight là lý do khách quay lại, không phải lý do họ thử lần đầu.",
+            "note" : "Không phải cửa hàng nào đóng cũng vì thua lỗ: hãng có chủ động ngừng nhận đối tác và đóng điểm không đạt chuẩn. Mức hòa vốn là lời các chủ tiệm, không phải số của công ty.",
+            "post" : "Hàng khách dài 100 mét ngày khai trương nói lên điều gì? Có lẽ ít hơn chúng ta nghĩ.\n\nHEYTEA từng có 4.610 cửa hàng tại Trung Quốc hồi tháng 10/2024. Đến tháng 9/2026 còn 3.599, giảm gần 22%.\n\nMột chủ tiệm nhượng quyền kể tháng đầu thu hơn 600.000 tệ, tháng thứ hai giảm một nửa. Theo các chủ tiệm, mức hòa vốn của HEYTEA khoảng 150.000 tệ mỗi tháng, còn Mixue khoảng 80.000 tệ.\n\nĐiều mình rút ra: ngày khai trương đo sự tò mò, khách quay lại mới đo nhu cầu. Đánh giá một mô hình F&B, mình sẽ nhìn doanh thu tháng thứ ba và điểm hòa vốn trước khi nhìn độ dài hàng chờ.\n\nBạn dùng chỉ số nào để phân biệt tò mò với nhu cầu thật?\n\nNguồn: Kenh14 tổng hợp từ GeoHey, 36Kr, Zhengu Lab, 12/2026\n#MarketResearch #Franchise #FnB",
+            "trend" : 2
+         },
+         {
+            "insight" : "1. Vào Shopee hoặc TikTok Shop, ghi lượt bán của 10 sản phẩm đầu ở nhóm BB cream và chì môi, lặp lại sau 4 tuần.\n2. Đọc 50 đánh giá, đếm các từ như “nhẹ”, “tự nhiên”, “che phủ”.\n3. Phỏng vấn 5 người về món họ bỏ bớt và món họ mua thêm.\n4. Insight là thứ họ đổi lấy, không chỉ thứ họ mua.",
+            "note" : "Đây là lượt tìm kiếm trên một cửa hàng online, không phải doanh số toàn thị trường. Giữ chữ “giả thuyết” trong bài.",
+            "post" : "Dữ liệu tìm kiếm của Olive Young cho thấy một thay đổi nhỏ nhưng đáng chú ý trong ngành làm đẹp Hàn Quốc.\n\nTháng 11/2026 so với cùng kỳ năm trước:\n• BB cream: +52%\n• Highlight không nhũ: +86%\n• Chì kẻ viền môi: +90%\n\nNền mỏng hơn, nhưng chi tiết nhỏ lại được quan tâm nhiều hơn. Báo Hankyung gắn xu hướng này với phong cách old money đang lan từ thời trang sang makeup.\n\nGiả thuyết của mình: “trang điểm nhẹ” không có nghĩa là mua ít đi. Người dùng có thể đang chuyển sự quan tâm từ món che phủ sang món tạo đường nét. Cần thêm dữ liệu doanh số để kiểm chứng.\n\nBạn có thấy điều tương tự ở người dùng Việt Nam không?\n\nNguồn: CJ Olive Young, dẫn theo Hankyung, 26/12/2026\n#BeautyIndustry #ConsumerInsights #KBeauty",
+            "trend" : 3
+         },
+         {
+            "insight" : "1. Đến một chợ đồ cũ hoặc cửa hàng thanh lý, quan sát 30 phút: khách chạm vào gì, chụp gì, ở lại bao lâu.\n2. Hỏi 5 khách: nếu món này bán online cùng giá, bạn có mua không?\n3. Tách hai động lực: vì rẻ và vì vui.\n4. Nếu đa số không mua online, trải nghiệm mới là thứ họ trả tiền.",
+            "note" : "Đây là câu chuyện của một cửa hàng và lượt khách do chủ kho nói, chưa đủ để kết luận cho cả thị trường. Xin phép trước khi chụp hoặc phỏng vấn khách.",
+            "post" : "Một kho hàng xa trung tâm, không nhân viên tư vấn, lại thành điểm đến cuối tuần của người trẻ ở Thành Đô.\n\nKho gốm này bán hàng xuất khẩu dư, có món chỉ 3 đến 5 tệ. Khách cầm rổ, tự đi tìm. Chủ kho cho biết ngày đông nhất có thể đón cả nghìn lượt khách.\n\nMình thấy thú vị ở chỗ: những thứ thường bị xem là điểm trừ như hàng lộn xộn, mỗi chiếc một khác, không ai tư vấn, ở đây lại tạo ra cảm giác săn kho báu.\n\nCâu hỏi cho người làm bán lẻ: trải nghiệm nào của bạn đang bị sửa cho gọn, trong khi khách lại thích tự khám phá?\n\nNguồn: Cover News, 12/2026\n#Retail #ConsumerBehavior #GenZ",
+            "trend" : 4
+         }
+      ],
       "note" : "Từ số này trang chỉ chọn đời sống, lối sống, kinh doanh, đồ ăn, đồ uống, làm đẹp và trend mới. Nguồn chính đăng ngày 25 và 26/12/2026; riêng bến hoa Phúc Xá dùng bài ngày 5/12 và 23/12. Phần gợi ý là ý tưởng của trang, không phải thông tin từ báo.",
       "trends" : [
          {
