@@ -1,5 +1,165 @@
 [
    {
+      "date" : "2026-12-28",
+      "linkedin" : [
+         {
+            "insight" : "1. Chọn một quán trà gần bạn, bấm giờ 10 ly thường và 10 ly món mới vào giờ đông.\n2. Lấy giá bán chia cho số phút làm để so hai nhóm.\n3. Đọc 50 đánh giá, đếm lời chê về chờ lâu và về chất lượng không đều.\n4. Insight nằm ở món được khen nhiều nhưng thu ít tiền nhất trên mỗi phút.",
+            "note" : "Thời gian làm món là lời kể của một người từng quản lý quán, không phải số đo toàn ngành. Số món mới và tốc độ tăng là của năm 2025, do bài báo dẫn từ Hongcan.",
+            "post" : "Một món bán chạy có thể vẫn là một món không nên bán?\n\nMùa đông này, kẹo táo thành món hot ở các quán trà Trung Quốc. Nhưng phía sau quầy là câu chuyện khác:\n• Năm 2025, 75 thương hiệu trà tung ra 2.691 món mới\n• Tốc độ tăng của thị trường giảm từ 19,3% năm 2023 xuống 6,4%\n• Một cựu quản lý quán kể ly trà thường mất khoảng 30 giây, còn món đá xay nếp mất ít nhất 90 giây\n\nKhi quá đông, người quản lý này tạm báo hết món khó làm, dù đó là món hãng đang muốn đẩy.\n\nĐiều mình rút ra: sức hút trên mạng chỉ là một nửa câu trả lời. Nửa còn lại là đội ngũ có làm được món đó đều tay vào giờ cao điểm hay không. Giả thuyết của mình là nên tính doanh thu trên mỗi phút thao tác, thay vì chỉ nhìn số ly bán ra.\n\nBạn từng thấy sản phẩm nào hút khách nhưng làm đội ngũ kiệt sức chưa?\n\nNguồn: The Paper, 27/12/2026\n#FnB #MarketResearch #Operations",
+            "trend" : 1
+         },
+         {
+            "insight" : "1. Chọn một món đặc sản hoặc món từng hot ở khu có nhiều du khách.\n2. Đếm khách Việt và khách nước ngoài mua món đó trong hai khung giờ.\n3. Hỏi 5 du khách: họ biết món này từ đâu và từ khi nào?\n4. Insight là độ trễ giữa lúc người Việt chán và lúc du khách bắt đầu tìm.",
+            "note" : "Mức tăng 328,7% có thể cao vì quý 1 xuất phát thấp, và bài báo không nêu số tiền cụ thể. Đây là dữ liệu của một chuỗi.",
+            "post" : "Một trend đã nguội với người bản địa có thể vẫn đang nóng với du khách.\n\nSố liệu của chuỗi cửa hàng tiện lợi CU tại Hàn Quốc về bánh quy dẻo kiểu Dubai năm 2026:\n• Hơn 4 triệu chiếc đã bán, khách nước ngoài mua khoảng 25%\n• Quý 3 so với quý 1: tổng doanh thu giảm 52,3%\n• Cùng giai đoạn, doanh thu từ khách nước ngoài tăng 328,7%\n\nNếu chỉ nhìn đường tổng, ta dễ kết luận món này đã hết thời. Tách theo nhóm khách, câu chuyện khác hẳn.\n\nĐiều mình rút ra: trước khi ngừng một sản phẩm, hãy hỏi “nó nguội với ai?”. Giả thuyết của mình là du khách biết tới trend chậm hơn, nên vòng đời sản phẩm ở nhóm này dài hơn. Cần thêm dữ liệu theo quốc tịch để kiểm chứng.\n\nỞ Việt Nam, món nào người trong nước đã quen nhưng du khách vẫn tìm mua?\n\nNguồn: Maekyung, 27/12/2026\n#ConsumerInsights #Retail #MarketResearch",
+            "trend" : 2
+         },
+         {
+            "insight" : "1. Sau 31/12, đọc 50 đánh giá đầu tiên trên Olive Young bằng công cụ dịch.\n2. Chia lý do mua thành ba nhóm: công dụng, quà kèm, nhân vật yêu thích.\n3. Hỏi 5 người quen: nếu bỏ quà kèm, bạn còn mua không?\n4. Insight là thứ khách thật sự trả tiền: sản phẩm, quà hay cảm giác thuộc về.",
+            "note" : "Thông tin đến từ thông cáo của hãng trước ngày bán, chưa có doanh số. Số thương hiệu và sản phẩm là con số dự kiến.",
+            "post" : "Vì sao một tuýp kem đánh răng lại cần bốn phiên bản?\n\nNgày 31/12, LG H&H bán kem tay và kem đánh răng Harry Potter tại Olive Young, Hàn Quốc. Mỗi loại ứng với một nhà ở Hogwarts. Bọt kem đánh răng đổi từ màu của nhà sang màu hồng của hãng.\n\nQuy mô cả chiến dịch cũng đáng chú ý: khoảng 50 thương hiệu, khoảng 230 sản phẩm, từ mỹ phẩm đến đồ ăn.\n\nĐiều mình rút ra: phần hay không chỉ là logo nổi tiếng. Khách được trả lời câu hỏi “mình thuộc về đâu?” ngay tại kệ hàng. Một lựa chọn vốn nhàm chán trở thành lựa chọn về bản thân.\n\nGiả thuyết cần kiểm chứng: sản phẩm cho khách “chọn phe” sẽ được chụp ảnh và mua làm quà nhiều hơn bản chỉ đổi bao bì. Hàng chưa lên kệ, nên mình sẽ chờ phản hồi thật trước khi kết luận.\n\nBạn từng mua món gì chỉ vì nó “đúng là mình”?\n\nNguồn: Newsbuzz, Shina Ilbo, 27/12/2026\n#Branding #ConsumerBehavior #KBeauty",
+            "trend" : 3
+         }
+      ],
+      "note" : "Nguồn chính của bốn trend đăng ngày 27/12/2026; bài bổ sung về kẹo táo đăng ngày 11 và 12/12, về bánh cuộn ngày 23 và 26/12. Trend “con vật giống mình” cũ hơn 24 giờ, báo đăng từ 23 đến 26/12. Phần gợi ý là ý tưởng của trang, không phải thông tin từ báo.",
+      "trends" : [
+         {
+            "art" : "fruit",
+            "country" : "CN",
+            "detail" : "Kẹo táo vốn là món vỉa hè: quả táo nhúng nước đường nóng, nguội lại thành lớp vỏ giòn. Mùa đông này món được cắt miếng, xếp vào ly, thêm kem hoặc sữa chua. Một số tiệm ngọt nhỏ đông khách nhờ nó, và các chuỗi lớn nhanh chóng làm theo. Bản của ChaPanda (tên Trung là Trà Bách Đạo) có giá khoảng 12,9 tệ.\nCái khó nằm ở nồi đường. Theo một chủ tiệm chuyên món này, dưới 140 độ thì đường chảy và dính răng, trên 170 độ thì đắng. Khách phàn nàn đường quá dính, táo thâm; có người kể bị bong mão răng, nhưng đó là lời kể cá nhân. Cũng có khách khen ly của mình giòn và ngon.\nBài đăng ngày 27/12 trên The Paper kể chuyện sau quầy. Nhân viên một chuỗi khác, Shuyi, vào làm từ tháng 8 và đã phải học làm tào phớ, chè mè đen rồi đến thắng đường. Một người từng quản lý quán nói ly trà thường chỉ mất khoảng 30 giây, còn món đá xay nếp mất ít nhất một phút rưỡi. Lúc quá đông, người này tạm chuyển món khó sang trạng thái hết hàng.\nVì sao các chuỗi vẫn ra món liên tục? Năm 2025, 75 thương hiệu tung ra 2.691 món mới, trong khi tốc độ tăng của thị trường trà kiểu mới giảm từ 19,3% năm 2023 xuống 6,4%. Mở thêm tiệm không còn dễ, nên họ cố bán nhiều hơn ở tiệm đang có. Có món thành công, cũng có món mỗi ngày bán một hai ly mà sáng nào cũng phải chuẩn bị nguyên liệu.",
+            "idea" : "Content: thử làm kẹo táo tại nhà, đếm xem mấy quả mới thành công, hoặc kể “một ly nước cần bao nhiêu công đoạn”. Kinh doanh: bán theo mẻ nhỏ cuối tuần, nhận đặt trước, chỉ làm một món cho quen tay. Cần kiểm tra trước độ dính răng, thời gian lớp đường giữ giòn khi giao xa và an toàn khi nấu đường nóng.",
+            "image" : "https://q2.itc.cn/q_70/images03/20261212/395bf2206e4545bb912e99277de0bb56.jpeg",
+            "imageCredit" : "Sohu",
+            "platforms" : [
+               "Weibo"
+            ],
+            "sources" : [
+               {
+                  "name" : "The Paper (27/12)",
+                  "url" : "https://www.thepaper.cn/newsDetail_forward_34788481"
+               },
+               {
+                  "name" : "PEdaily (11/12)",
+                  "url" : "https://news.pedaily.cn/202612/573132.shtml"
+               },
+               {
+                  "name" : "Sohu (12/12)",
+                  "url" : "https://www.sohu.com/a/1113921410_121124401"
+               }
+            ],
+            "title" : "Kẹo táo gây sốt ở quán trà Trung Quốc, bếp thì đuối sức",
+            "type" : "Đồ uống",
+            "what" : "Táo bọc đường, cắt miếng, cho vào ly cùng sữa chua và dâu là món ngọt nổi bật mùa đông này ở Trung Quốc. Chuỗi trà ChaPanda bán món này rồi bị khách chê không đều tay, còn nhân viên than quá khó làm. Lời kêu gọi gỡ món đã lên hot search Weibo ngày 12/12.",
+            "why" : "Ly kẹo táo đỏ bóng rất hợp không khí mùa đông nên dễ được chia sẻ. Nhưng người xem cũng thương nhân viên quán trà: lương pha trà mà phải học thêm nghề thắng đường. Câu chuyện chạm đúng nỗi mệt của người đi làm."
+         },
+         {
+            "art" : "food",
+            "country" : "KR",
+            "detail" : "Cuối năm, các cửa hàng tiện lợi Hàn Quốc bắt đầu đua nhau bán bánh cuộn meringue. Đây là lớp lòng trắng trứng đánh đường, nướng mỏng rồi cuộn với kem, trái cây. Đầu tháng 12, một gian bán tạm trong trung tâm thương mại Shinsegae Gangnam hết 300 phần chỉ sau hơn hai tiếng.\nCửa hàng tiện lợi chạy theo rất nhanh. CU cho hạt dẻ cười và sợi kadaif giòn, vốn là nhân của bánh quy dẻo Dubai, vào bên trong cuộn bánh. Hồi mùa xuân, bốn chuỗi lớn cũng chỉ mất chưa đầy ba tuần để cùng bán bánh gạo bơ kiểu Thượng Hải.\nBáo Maekyung đăng bản tổng kết năm. CU bán hơn 4 triệu chiếc bánh quy dẻo kiểu Dubai, trong đó khách nước ngoài mua hơn 1 triệu. Điều thú vị là tổng doanh thu món này trong quý 3 giảm 52,3% so với quý 1, nhưng riêng phần khách nước ngoài lại tăng 328,7%. Tức là món đã nguội với người Hàn vẫn còn mới với du khách.\nMùa thu, bánh nếp lên ngôi: vị sữa chua của GS25 làm cùng tiệm Hanjeongseon bán hơn 700.000 chiếc trong một tháng. Một khảo sát hồi tháng 1 với 1.000 người quan tâm đến quán ngon cho thấy 79% thấy trend món ngọt đổi quá nhanh, nhưng 58,7% vẫn muốn thử dù đắt.",
+            "idea" : "Content: quay cận tiếng giòn, hoặc so bản tự làm với bản mua tiệm. Kinh doanh: bán thử 20 đến 30 phần mỗi cuối tuần, nhận đặt trước, đổi vị bằng trái cây Việt như xoài hoặc chanh dây. Rủi ro lớn là trời ẩm làm vỏ mất giòn, cần thử độ giòn sau 2 và 4 giờ.",
+            "image" : "https://news.nateimg.co.kr/orgImg/mk/2026/12/27/news-p.v1.20261227.b889924df96846a8ba28bfc9b8f12e77_P1.jpg",
+            "imageCredit" : "Maekyung",
+            "platforms" : [
+               "Mạng xã hội"
+            ],
+            "sources" : [
+               {
+                  "name" : "Maekyung qua Nate (27/12)",
+                  "url" : "https://news.nate.com/view/20261227n05121"
+               },
+               {
+                  "name" : "Newsway (26/12)",
+                  "url" : "https://www.newsway.co.kr/news/view?ud=2026122411150063549"
+               },
+               {
+                  "name" : "Money Today qua Nate (23/12)",
+                  "url" : "https://m.news.nate.com/view/20261223n02186"
+               }
+            ],
+            "title" : "Bánh cuộn meringue vào cửa hàng tiện lợi Hàn, giá 4.900 won",
+            "type" : "Đồ ăn",
+            "what" : "Meringue là lòng trắng trứng đánh bông với đường rồi nướng. Người Hàn nướng thành lớp mỏng, cuộn với kem và trái cây, ngoài giòn trong dẻo. Chuỗi CU bán vị hạt dẻ cười từ 17/12, còn 7-Eleven bán chính thức vị dâu từ 30/12.",
+            "why" : "Tiếng vỏ bánh vỡ khi chạm nĩa rất hợp video ngắn. Ở trung tâm thương mại, một miếng có giá 8.000 đến 13.000 won, nên bản 4.900 won giúp nhiều người thử được. Trước một tiệm ở Euljiro, Seoul, khách phải chờ hơn 30 phút."
+         },
+         {
+            "art" : "film",
+            "country" : "KR",
+            "detail" : "LG H&H, tập đoàn hàng tiêu dùng Hàn Quốc, công bố ngày 27/12 rằng hai thương hiệu của họ sẽ có phiên bản Harry Potter. Beyond làm kem dưỡng tay, còn Euthymol làm kem đánh răng và bàn chải. Hàng bán tại Olive Young, chuỗi cửa hàng làm đẹp lớn ở Hàn, cả trên mạng lẫn tại tiệm.\nBeyond có bốn tuýp kem tay, mỗi tuýp ứng với một nhà trong trường phép thuật Hogwarts: Gryffindor, Slytherin, Ravenclaw và Hufflepuff. Mùi hương và chất kem của từng loại khác nhau, nên lựa chọn không chỉ nằm ở bao bì.\nEuthymol biến việc đánh răng thành trò nhỏ. Bọt lúc đầu mang màu của nhà, sau chuyển thành màu hồng quen thuộc của hãng. Quà kèm tùy sản phẩm, có túi hình thư nhập học và đồ nặn kem hình chiếc chổi Nimbus 2000.\nĐây là một phần của chiến dịch lớn hơn. Theo báo Shina Ilbo, khoảng 50 thương hiệu dự kiến tung ra khoảng 230 sản phẩm Harry Potter tại Olive Young dịp năm mới 2027, từ mỹ phẩm đến đồ ăn và đồ sở thích. Thời điểm được chọn trùng với loạt phim Harry Potter mới của HBO.",
+            "idea" : "Content: “bạn thuộc nhà nào thì hợp mùi kem tay nào”, hoặc quay cảnh bọt đổi màu. Kinh doanh: áp dụng ý “chọn phe của bạn” cho nến, xà phòng hay móc khóa với nhân vật tự vẽ, làm thử bốn mẫu số lượng nhỏ. Không dùng tên hay hình Harry Potter khi chưa có giấy phép.",
+            "image" : "https://news.nateimg.co.kr/orgImg/ak/2026/12/27/20261227500306.png",
+            "imageCredit" : "LG H&H, qua Nate",
+            "platforms" : [
+               "Mạng xã hội"
+            ],
+            "sources" : [
+               {
+                  "name" : "Newsbuzz (27/12)",
+                  "url" : "https://www.newsbuzz.co.kr/news/articleView.html?idxno=28282"
+               },
+               {
+                  "name" : "Shina Ilbo (27/12)",
+                  "url" : "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099611"
+               }
+            ],
+            "title" : "Kem đánh răng Harry Potter đổi màu bọt sắp bán ở Olive Young",
+            "type" : "Kinh doanh",
+            "what" : "Từ 31/12, chuỗi mỹ phẩm Olive Young bán kem tay và kem đánh răng phiên bản Harry Potter của hai thương hiệu thuộc LG H&H. Kem đánh răng có bốn loại theo bốn nhà ở Hogwarts, khi chải bọt đổi từ màu của nhà sang hồng. Đây là sản phẩm sắp ra mắt, chưa có số bán.",
+            "why" : "Người mua được chọn “nhà” của mình, nên món đồ dùng hằng ngày thành cách thể hiện cá tính. Quà kèm cũng dễ sưu tầm: kẹp sách nam châm, đồ nặn kem hình chổi bay, hộp cắm bàn chải hình chiếc nón phân loại."
+         },
+         {
+            "art" : "food",
+            "country" : "VN",
+            "detail" : "Cách làm rất đơn giản: gắp từng con cá nhỏ đặt lên đĩa, đầu quay ra ngoài, đuôi chụm vào giữa, hết vòng này tới vòng khác. Cuối cùng thả nhúm ớt đỏ vào giữa làm nhụy hoa. Chủ kênh nói chỉ mất ba bốn phút. Đến bữa, cả đĩa được trút vào nồi.\nNăm 2023, kiểu xếp này từng thành phong trào, clip nổi nhất có hơn 12 triệu lượt xem. Dân mạng đùa gọi đó là “hệ tư tưởng Rảnh Thị” rồi đem xếp cả chả lụa, rau và ốc luộc.\nKiểu clip này được gọi là “oddly satisfying”, hiểu nôm na là xem đã mắt mà khó nói vì sao. Bài báo dẫn tạp chí Discover: một cách giải thích là não thích cảm giác mọi thứ vừa khít và việc đã xong, dù giới nghiên cứu chưa hiểu hết.\nNgười xem ở lại còn vì sự thật thà. Khoe mâm cơm 40.000 đồng xong, chị nói ngay không phải bữa nào cũng vậy, có bữa tốn mấy trăm nghìn. Đầu mùa cá linh có lúc 200.000 đến 250.000 đồng một ký, sau xuống 80.000 đồng ở chỗ chị.",
+            "idea" : "Content: quay một việc nhỏ từ lúc bừa đến lúc gọn trong 30 đến 60 giây, giữ tiếng thật, như xếp trái cây hoặc soạn hộp cơm. Kinh doanh: thử gói rau củ hoặc mứt Tết xếp sẵn thành hình đẹp, nhận đặt trước vài phần. Cần tính công xếp và cách giữ hình khi giao.",
+            "image" : "https://kenh14cdn.com/thumb_w/1200/203336854389633024/2026/12/27/avatar1798331966687-17983319715011338481377.gif.png",
+            "imageCredit" : "Kenh14",
+            "platforms" : [
+               "TikTok"
+            ],
+            "sources" : [
+               {
+                  "name" : "Kenh14 (27/12)",
+                  "url" : "https://kenh14.vn/cuoi-nam-ngap-trong-deadline-ru-nhau-xem-ranh-thi-xep-ca-thu-vui-quen-thuoc-khien-dan-mang-xem-hoai-khong-chan-21526122707403141.chn"
+               }
+            ],
+            "title" : "Xem xếp cá thành bông hoa để xả stress cuối năm",
+            "type" : "Lối sống",
+            "what" : "Kênh TikTok Rảnh Thị nổi từ năm 2023 nhờ clip xếp cá nhỏ thành vòng tròn như bông hoa trước khi nấu. Kenh14 ghi nhận gần bốn năm sau, nhiều người vẫn xem say sưa, nhất là cuối tháng 12 bận rộn. Clip gần đây dùng cá linh, loại cá mùa nước nổi miền Tây.",
+            "why" : "Việc này có đầu có cuối và mọi thứ vào đúng chỗ, trái với công việc cuối năm cứ dở dang. Người xem còn thích nhịp sống đi kèm: hái cà, bẻ bắp, nấu mâm cơm khoảng 40.000 đồng."
+         },
+         {
+            "art" : "chat",
+            "country" : "VN",
+            "detail" : "Theo Thanh Niên, câu lệnh gốc viết bằng tiếng Hàn, xuất hiện trên Instagram từ ngày 17/12 rồi lan sang X. Một bài trên Threads đạt gần 1 triệu lượt xem trong chưa đầy 24 giờ. Đến 23/12, ảnh kiểu này đã tràn ngập Facebook ở Việt Nam.\nCâu lệnh yêu cầu AI xem dáng mặt, đôi mắt, biểu cảm để chọn con vật. Sau đó AI dựng ảnh studio, người và vật nhìn cùng hướng với vẻ mặt giống nhau. Người chơi không được báo trước đó là con gì.\nTuổi Trẻ xếp đây là một trend nổi bật tuần 21 đến 24/12, bên cạnh video nhìn lại năm cũ, bảng mục tiêu 2027 và trò quấn dây thun đến khi quả dưa hấu vỡ. Kết quả chỉ là cách công cụ diễn giải bức ảnh, không có giá trị khoa học.\nMặt cần cẩn thận là dữ liệu khuôn mặt. Cơ quan an ninh mạng từng nhắc rằng loại thông tin này rất khó thu hồi khi đã bị thu thập hoặc lạm dụng. Chuyên gia Ngô Minh Hiếu cũng cảnh báo về các nền tảng AI không rõ nguồn gốc, vì ảnh có thể bị dùng để giả mạo.",
+            "idea" : "Content: làm bản “thú cưng của bạn giống nghề gì”, dùng ảnh thú cưng thay cho mặt người. Kinh doanh: nhận làm thiệp hoặc sticker thú cưng theo yêu cầu, thử với 10 khách đầu tiên. Cần xin phép dùng ảnh, nói rõ có dùng AI và xóa ảnh gốc sau khi giao.",
+            "platforms" : [
+               "Facebook",
+               "Instagram",
+               "Threads",
+               "X"
+            ],
+            "sources" : [
+               {
+                  "name" : "Thanh Niên (23/12)",
+                  "url" : "https://thanhnien.vn/trao-luu-anh-ai-tim-con-vat-giong-minh-bung-no-tren-mang-xa-hoi-18526122322153864.htm"
+               },
+               {
+                  "name" : "Tuổi Trẻ (26/12)",
+                  "url" : "https://tuoitre.vn/dan-mang-ran-ran-voi-trend-dua-hau-no-tung-ai-tim-con-vat-giong-minh-con-trend-nao-hot-nua-100261225005546366.htm"
+               },
+               {
+                  "name" : "CafeBiz (24/12)",
+                  "url" : "https://cafebiz.vn/cau-lenh-nho-ai-tim-con-vat-giong-minh-trend-moi-khien-dan-tinh-dua-nhau-thu-176261223183625925.chn"
+               }
+            ],
+            "title" : "Nhờ AI tìm con vật giống mình rồi chụp chung bộ ảnh",
+            "type" : "Trend mới",
+            "what" : "Người chơi gửi ảnh chân dung cho ChatGPT hoặc Gemini kèm một câu lệnh có sẵn. AI chọn con vật có nét giống nhất, rồi tạo ảnh kiểu tạp chí với người và vật ngồi cạnh nhau. Trang phục lấy cảm hứng từ màu lông con vật.",
+            "why" : "Kết quả chỉ hiện ra trong ảnh nên có yếu tố bất ngờ, bạn bè dễ rủ nhau làm rồi so ai là cáo, ai là mèo. Trào lưu cũng làm dấy lên lo ngại về việc đưa ảnh khuôn mặt cho công cụ AI."
+         }
+      ]
+   },
+   {
       "date" : "2026-12-27",
       "linkedin" : [
          {
