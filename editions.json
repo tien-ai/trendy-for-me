@@ -1,5 +1,152 @@
 [
    {
+      "date" : "2027-01-01",
+      "linkedin" : [
+         {
+            "insight" : "1. Dùng Google Trends so sánh “sticker dựng cảnh”, “hạt ghép” và “tô tượng” tại Việt Nam trong 12 tháng.\n2. Đọc 50 đánh giá của sản phẩm tương tự trên sàn, chia thành khen, chê và lý do mua.\n3. Phỏng vấn 5 người từng đến tiệm thủ công: phần nào họ muốn làm ở nhà, phần nào vẫn cần tiệm?\n4. Insight nằm ở bước khách ngại nhất khi tự làm, vì đó là chỗ họ sẵn sàng trả tiền.",
+            "note" : "Số bán và lượt xem do báo Trung Quốc dẫn lại, chưa được kiểm chứng độc lập. Chưa có dữ liệu cho thấy nhu cầu ở Việt Nam tương tự.",
+            "post" : "Khi một sở thích chuyển từ cửa tiệm về bàn học, ai là người hưởng lợi?\n\nỞ Trung Quốc, miếng dán dựng cảnh đang nổi lên sau cơn sốt hạt ghép. Người chơi dùng nhíp dán từng lớp sticker để tạo ra một góc phố hay quán cà phê thu nhỏ.\n\nBa dữ kiện mình chú ý:\n• Một mẫu giá từ 9,5 tệ đã bán hơn 9 vạn bộ trên một sàn.\n• Có xưởng in ở Long Cảng, Ôn Châu kín đơn từ 3 đến 6 tháng tới.\n• Hạt ghép tạo ra nhiều tiệm trải nghiệm, còn món này mua về nhà là chơi được.\n\nĐiều mình rút ra: hai sản phẩm cho cảm giác khá giống nhau, nhưng giá trị lại rơi vào những mắt xích khác nhau. Với hạt ghép là mặt bằng và dịch vụ ủi. Với miếng dán là họa sĩ, xưởng in và kênh online.\n\nGiả thuyết của mình: trước khi chạy theo một trend, doanh nghiệp nên hỏi khách cần gì để chơi trọn vẹn, và bước nào họ không tự làm được. Đó mới là chỗ có thể thu tiền.\n\nTheo bạn, sở thích nào ở Việt Nam đang chuyển từ cửa tiệm về nhà?\n\nNguồn: Hangzhou.com.cn, The Paper (31/12/2026)\n#NghiênCứuThịTrường #HànhViTiêuDùng #XuHướng",
+            "trend" : 1
+         },
+         {
+            "insight" : "1. Lập bảng 9 món với ba cột: lạ, rẻ, trải nghiệm tại chỗ. Mỗi món chỉ chọn một lý do chính.\n2. Xem Google Trends từng món để biết đỉnh nằm ở đâu và sau bao lâu thì giảm.\n3. Ngồi một quán có bán món theo trend trong hai buổi, đếm bao nhiêu khách gọi món đó.\n4. Hỏi 5 người đã ăn: có mua lại không, vì sao? Insight nằm ở khoảng cách giữa tò mò và quay lại.",
+            "note" : "Số bán của tiệm bánh là một trường hợp riêng, không đại diện thị trường. Khảo sát chỉ tính nửa đầu năm 2026, nên đọc báo cáo gốc trước khi trích.",
+            "post" : "Một chiếc croissant kẹp chả có thể bán gấp 4 đến 5 lần croissant thường. Điều gì nằm sau con số đó?\n\nVnExpress vừa điểm lại 9 trào lưu ăn uống của năm 2026. Mình chú ý ba dữ kiện:\n• Một tiệm ở Vũng Tàu bán 100 đến 200 croissant kẹp chả mỡ mỗi ngày, giá 45.000 đồng.\n• 39% trong 934 thực khách được iPOS.vn và Nestlé Professional khảo sát đã thử đồ uống giá tiết kiệm.\n• 35% đã thử lẩu bò tươi thái tay trong nửa đầu năm.\n\nĐiều mình rút ra: “món gây sốt” không phải một nhóm duy nhất. Có món kéo khách bằng sự lạ, có món bằng giá, có món bằng cảm giác tươi ngay trước mắt.\n\nGiả thuyết của mình: món thắng nhờ sự lạ cần được đo bằng tỷ lệ mua lại, còn món thắng nhờ giá cần được đo bằng lợi nhuận trên mỗi đơn. Dùng chung một thước đo rất dễ dẫn đến quyết định mở rộng sai.\n\nNếu chỉ được theo dõi một con số sau tháng đầu ra món mới, bạn sẽ chọn số nào?\n\nNguồn: VnExpress (31/12/2026)\n#FnB #NghiênCứuThịTrường #NgườiTiêuDùngViệt",
+            "trend" : 2
+         },
+         {
+            "insight" : "1. Chọn 10 homestay hoặc khách sạn gần bạn, ghi giá ngày thường và ngày lễ.\n2. Đọc 50 đánh giá, đánh dấu câu nhắc đến nhóm bạn, trang trí, tiếng ồn, tầm nhìn.\n3. Phỏng vấn 5 người từng thuê phòng để tụ họp: họ đã bỏ lựa chọn nào khác?\n4. Insight nằm ở lựa chọn bị bỏ, vì nó cho biết khách thật sự so sánh bạn với ai.",
+            "note" : "Các số liệu do nền tảng đặt chỗ công bố, mỗi bên tính một cách và có thể có lợi ích quảng bá. Mức tăng phần trăm không cho biết quy mô ban đầu.",
+            "post" : "Khách thuê phòng đêm giao thừa đang mua chỗ ngủ hay mua một không gian riêng?\n\nMùa Tết Dương lịch năm nay ở Trung Quốc cho vài gợi ý:\n• 83,5% đơn đặt khách sạn trên Meituan dịp này đến từ người trẻ.\n• Lượt tìm nhà tắm mở 24 giờ trong nửa đầu tháng 12 tăng 390% so với cùng kỳ.\n• Phòng nhìn ra pháo hoa được săn nhiều hơn phòng thường, và có người chấp nhận trả thêm.\n\nKhách kể rằng họ muốn một nơi không bị làm phiền để trang trí, ăn uống và đếm ngược cùng bạn thân.\n\nĐiều mình rút ra: đối thủ của khách sạn đêm đó không chỉ là khách sạn khác. Đó còn là quán karaoke, nhà hàng, trung tâm tắm và cả phòng khách ở nhà.\n\nGiả thuyết của mình: nếu doanh nghiệp định nghĩa sản phẩm theo dịp gặp gỡ thay vì theo loại phòng, họ sẽ nhìn ra những gói dịch vụ mới cho nhóm nhỏ.\n\nỞ Việt Nam, nhóm bạn của bạn thường chọn đâu khi cần một không gian riêng?\n\nNguồn: Cover News, Time Finance (1/1/2027)\n#HànhViTiêuDùng #DịchVụ #NghiênCứuThịTrường",
+            "trend" : 3
+         }
+      ],
+      "note" : "Bài nguồn đăng ngày 31/12/2026 và 1/1/2027. Miếng dán dựng cảnh đã nóng lên từ khoảng cuối tháng 12, còn bài món ăn Việt là bản tổng kết cả năm 2026. Phần gợi ý là ý tưởng của trang, không phải thông tin từ báo.",
+      "trends" : [
+         {
+            "art" : "game",
+            "country" : "CN",
+            "detail" : "Năm trước, nhiều người trẻ Trung Quốc mê hạt ghép: xếp hạt nhựa thành hình rồi ủi cho dính lại. Nay một món thủ công khác đang nổi lên, gọi là miếng dán dựng cảnh. Dụng cụ chỉ gồm tấm bìa cứng, vài tờ sticker và một chiếc nhíp.\nMột nhân viên văn phòng kể với báo ở Hàng Châu rằng mình đã mua khoảng 20 bộ trong một tháng, có lần bắt đầu lúc 10 giờ tối và ngẩng lên thì trời đã sáng. Từ khi chơi món này, người đó không quay lại tiệm hạt ghép nữa.\nTheo báo Trung Quốc, chủ đề này vượt 1,5 tỷ lượt xem trên Xiaohongshu. Số liệu trên Douyin thì các báo ghi khác nhau. Một mẫu giá từ 9,5 tệ bán hơn 9 vạn bộ trên một sàn. Có nhà bán hơn 5 vạn đơn trong một ngày, và một mẫu mới chưa mở bán đã có hơn một vạn người chờ.\nĐiểm đáng chú ý là tiền không chảy về tiệm trải nghiệm như thời hạt ghép. Phần lợi nằm ở họa sĩ, xưởng in và kênh bán online. Ở Long Cảng, thuộc Ôn Châu, có xưởng in kín đơn từ 3 đến 6 tháng tới. Hàng chục doanh nghiệp nơi đây đã tham gia, giá trị sản xuất dự kiến gần 200 triệu tệ một năm.\nCác chuyên gia được dẫn lời cho rằng muốn sống lâu hơn một cơn sốt, sản phẩm cần bản quyền, sáng tạo và một nhóm người chơi ổn định.",
+            "idea" : "Content: quay cảnh dán một góc phố từ tờ giấy trống đến khi hoàn thành, tua nhanh và giữ tiếng nhíp. Kinh doanh: thử in số lượng ít một bộ cảnh Việt Nam như quán cóc hay tiệm tạp hóa, vẽ riêng hoặc mua quyền từ họa sĩ, rồi nhận đặt trước. Rủi ro cần kiểm tra: bản quyền hình vẽ và việc trend có thể nguội nhanh.",
+            "image" : "https://hznews.hangzhou.com.cn/jingji/content/2026-12/31/31ccc89d-bf12-4a99-8ba7-9168a7977879.jpg",
+            "imageCredit" : "Hangzhou.com.cn",
+            "platforms" : [
+               "Xiaohongshu",
+               "Douyin"
+            ],
+            "sources" : [
+               {
+                  "name" : "Hangzhou.com.cn",
+                  "url" : "https://hznews.hangzhou.com.cn/jingji/content/2026-12/31/content_9445798.htm"
+               },
+               {
+                  "name" : "The Paper",
+                  "url" : "https://www.thepaper.cn/newsDetail_forward_34828070"
+               },
+               {
+                  "name" : "21jingji",
+                  "url" : "https://m.21jingji.com/article/20261231/herald/8eaa1f10cc968aa66722498e6052ad6d.html"
+               }
+            ],
+            "title" : "Miếng dán dựng cảnh thay hạt ghép: có shop Trung Quốc bán 5 vạn đơn một ngày",
+            "type" : "Trend mới",
+            "what" : "Đây là bộ giấy nền kèm các tờ sticker nhựa. Người chơi dùng nhíp dán từng lớp để dựng thành quán cà phê, sân vườn cổ hay góc phố cũ thu nhỏ. Bộ đơn giản mất khoảng nửa tiếng, không cần kéo hay keo.",
+            "why" : "Người chơi kể rằng họ dán hàng giờ mà không thấy chán và rất có cảm giác thành tựu. Khác với hạt ghép (pixel bead) thường phải ra tiệm để ủi, món này mua về chơi tại nhà và dừng lúc nào cũng được. Video dán sticker còn được xem như một kiểu giải trí xả stress."
+         },
+         {
+            "art" : "food",
+            "country" : "VN",
+            "detail" : "Cuối năm, VnExpress tổng hợp những món từng khiến người Việt xếp hàng hoặc quay video trong năm 2026. Đây là bản nhìn lại cả năm, không phải chín món cùng nổi lên hôm nay.\nBánh croissant của Pháp kẹp giò chả thu hút hàng chục nghìn lượt tương tác từ giữa tháng 11. Một tiệm ở Vũng Tàu bán bản kẹp chả mỡ giá 45.000 đồng, mỗi ngày 100 đến 200 chiếc, gấp 4 đến 5 lần croissant thường. Trà sữa vú sữa gạo rang có giá từ 30.000 đến hơn 60.000 đồng một ly.\nGiữa năm, bánh ram ít Huế nổi nhờ phần đế chiên giòn đặt dưới lớp bánh nếp dẻo; quán Bà Chi cho biết mỗi cơ sở bán hơn 2.000 bánh một ngày. Sữa tuyết Vân Nam, làm từ sữa đông lạnh cào mỏng, từng khiến khách TP HCM xếp hàng tới hai tiếng.\nBáo cáo của iPOS.vn và Nestlé Professional khảo sát 934 thực khách trong nửa đầu năm. Có 39% đã thử đồ uống giá tiết kiệm và 35% đã ăn lẩu bò tươi thái tay.\nKhông phải cơn sốt nào cũng an toàn. Sau trào lưu bánh trứng kiến của người Tày, một số thực khách phải nhập viện vì dị ứng. Ảnh minh họa là bánh croissant phủ rong tóc tiên, loại rong sấy trông giống tóc, cũng nằm trong danh sách.",
+            "idea" : "Content: làm loạt video chấm lại 9 món, món nào đáng ăn lần hai và món nào chỉ để quay. Kinh doanh: tiệm bánh sẵn có thử một món ghép đặc sản quê, bán giới hạn cuối tuần và đếm số khách mua lại. Rủi ro cần kiểm tra: an toàn thực phẩm của nhân mặn và sức nóng ngắn của món theo trend.",
+            "image" : "https://vcdn1-dulich.vnecdn.net/2026/12/31/la-lung-trao-luu-an-banh-phu-k-9973-6235-1798707621.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=_GDj7DSj-eAZtm_4mJuTxg",
+            "imageCredit" : "VnExpress / Dexerto",
+            "platforms" : [
+               "TikTok",
+               "Threads"
+            ],
+            "sources" : [
+               {
+                  "name" : "VnExpress",
+                  "url" : "https://vnexpress.net/9-trao-luu-an-uong-gay-sot-tai-viet-nam-nam-2026-5162370.html"
+               }
+            ],
+            "title" : "Nhìn lại 9 món gây sốt 2026: croissant kẹp giò chả, trà sữa vú sữa",
+            "type" : "Đồ ăn",
+            "what" : "VnExpress điểm lại 9 trào lưu ăn uống nổi bật năm 2026 ở Việt Nam. Hai món mới nhất là bánh sừng bò kẹp giò chả từ giữa tháng 11 và trà sữa vú sữa gạo rang từ đầu tháng 12. Danh sách còn có sữa tuyết Vân Nam, bánh ram ít Huế, trà sữa giá rẻ và lẩu bò tươi thái tay.",
+            "why" : "Nhiều món dễ tò mò vì ghép hai thứ quen thuộc hoặc có kết cấu lạ. Video ăn thử kéo khách đến tận nơi: một chủ quán bánh ở Huế nói khách du lịch tăng gấp 3 đến 4 lần."
+         },
+         {
+            "art" : "chat",
+            "country" : "CN",
+            "detail" : "Đêm 31/12, khách sạn ở Trung Quốc không chỉ là chỗ ngủ. Theo số liệu Meituan được báo dẫn lại, 83,5% đơn đặt khách sạn dịp Tết Dương lịch đến từ người trẻ. Nền tảng Qunar cũng ghi nhận khách dưới 30 tuổi chiếm hơn 70%.\nMột người ở Quảng Châu kể với phóng viên rằng nhóm bạn mang đèn, bóng bay và gọi đồ ăn về phòng để cùng đếm ngược. Người khác biến căn phòng thành góc 2027 với gà rán, rượu vang và bao lì xì. Nhiều khách chịu trả thêm để có phòng nhìn ra pháo hoa.\nTrung tâm tắm cũng đông. Trên một con phố chưa đến 300 mét ở Bắc Kinh có tới bốn cơ sở lớn. Chiều 31/12, một nơi báo khách phải chờ ít nhất đến 6 giờ tối, tức khoảng 5 tiếng. Lượt tìm nhà tắm mở 24 giờ trên Meituan từ ngày 1 đến 17/12 tăng 390% so với cùng kỳ.\nGiá cũng đi lên. Cơ sở cao cấp Qushui Lanting ở Bắc Kinh nâng vé 24 giờ từ 1.399 lên 1.499 tệ, chưa gồm 10% phí dịch vụ. Một khách của chuỗi khác kể vé vào khá rẻ, nhưng cộng các dịch vụ thêm thì hết hơn 1.000 tệ.",
+            "idea" : "Content: so sánh ba cách đón năm mới cùng nhóm bạn gồm ở nhà, thuê phòng và ra phố, kèm chi phí thật từng người. Kinh doanh: thử gói trang trí và đồ ăn cho nhóm 4 đến 6 người, hợp tác với một homestay, bán cho sinh nhật trước khi làm dịp Tết. Rủi ro cần kiểm tra: quy định tiếng ồn, số khách tối đa và phí dọn dẹp.",
+            "image" : "https://n.sinaimg.cn/spider20270101/32/w1390h1042/20270101/3533-89fdfd7347a5215ad1b21f3831ccb8b2.jpg",
+            "imageCredit" : "Sina / Time Finance",
+            "platforms" : [
+               "Mạng xã hội"
+            ],
+            "sources" : [
+               {
+                  "name" : "Sina Tech / Time Finance",
+                  "url" : "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhcnyf9873797.shtml"
+               },
+               {
+                  "name" : "Cover News / NetEase",
+                  "url" : "https://www.163.com/dy/article/LFIGQ0S90514D3UH.html"
+               }
+            ],
+            "title" : "Người trẻ Trung Quốc đón năm mới trong nhà tắm và phòng khách sạn",
+            "type" : "Kinh doanh",
+            "what" : "Thay vì chen ở quảng trường, nhiều người trẻ Trung Quốc đặt phòng khách sạn hoặc vào trung tâm tắm trọn gói để đếm ngược. Những trung tâm này gom tắm nước nóng, buffet, rạp phim và karaoke vào một chỗ. Phòng có cửa kính lớn hoặc nhìn ra pháo hoa được tìm nhiều nhất.",
+            "why" : "Họ muốn một nơi riêng để trò chuyện, hát và trang trí theo ý mình. Một nhà nghiên cứu xã hội học nhận xét rằng câu hỏi nay là ở cùng ai và đón thế nào, không còn là đi đâu."
+         },
+         {
+            "art" : "music",
+            "country" : "KR",
+            "detail" : "Ngày đầu năm, hãng tin Yonhap điểm lại các kiểu cầu may đang lan trên mạng Hàn Quốc. Mở đầu là hình chú cừu nâng số 6 rồi số 7, dựa trên câu đùa “6-7” của trẻ em Âu Mỹ để nói về việc 2026 chuyển sang 2027.\nMột hình nền nổi từ mạng nước ngoài ghép diễn viên Robert Pattinson, tượng trưng cho nhiều việc làm, với Kris Jenner, tượng trưng cho tiền bạc. Dòng chữ trên hình có nghĩa là tôi có mọi thứ mình muốn. Người Hàn làm bản riêng với cầu thủ Son Heung-min, đạo diễn Bong Joon-ho và tuyển thủ game Faker.\nNhiều người tin lời bài hát đầu tiên sẽ báo trước cả năm. Vì vậy có bài viết chỉ rõ phải bấm phát lúc mấy giờ, mấy phút, mấy giây để câu hát đẹp vang lên đúng 0 giờ.\nVideo AI cũng góp vui: con vật mặt nghiêm phun nước về phía màn hình để đuổi cái nghèo. Ngoài ra còn có tục ăn 12 trái nho dưới gầm bàn và canh bánh gạo trang trí hình cừu hoặc số 2027.",
+            "idea" : "Content: làm bộ hình nền theo từng điều ước như việc làm, thi cử, tiết kiệm, rồi mời người xem chọn một tấm. Kinh doanh: bán thử bộ hình nền tự vẽ kèm trang ghi mục tiêu tháng cho dịp Tết Nguyên đán. Rủi ro cần kiểm tra: không dùng ảnh người nổi tiếng hay nhạc chưa xin phép, và không hứa hẹn kết quả tâm linh.",
+            "image" : "https://news.nateimg.co.kr/orgImg/yt/2027/01/01/AKR20261231129800505_12_i.gif",
+            "imageCredit" : "Yonhap / Nate",
+            "platforms" : [
+               "Instagram",
+               "X",
+               "YouTube"
+            ],
+            "sources" : [
+               {
+                  "name" : "Yonhap / Nate News",
+                  "url" : "https://news.nate.com/view/20270101n03944"
+               }
+            ],
+            "title" : "Hình nền hút tiền, bài hát đầu năm: người Hàn “gom may mắn” cho 2027",
+            "type" : "Lối sống",
+            "what" : "Trên mạng xã hội Hàn Quốc, nhiều người đổi hình nền cầu tài và chọn kỹ bài hát đầu tiên của năm. Họ còn chia sẻ video AI có con vật phun nước xua xui. Báo Hàn gắn trào lưu này với “lucky maxxing”, tức làm mọi cách để tăng vận may.",
+            "why" : "Cách làm vui, gần như không tốn tiền và ai cũng có thể chế lại theo ước muốn của mình. Những câu chú như “nợ thẻ hãy giảm đi” vừa hài vừa đúng nỗi lo thật."
+         },
+         {
+            "art" : "chat",
+            "country" : "VN",
+            "detail" : "Thời khắc chuyển năm, fanpage của vài quán cà phê không đăng ưu đãi mà đăng lời tạm biệt. Kenh14 ghi nhận ba trường hợp.\nTiny Cafe đóng cùng lúc ba cơ sở Nguyễn Tri Phương, Cầu Giấy và Thái Hà. Thương hiệu cảm ơn khách và hẹn gặp ở các cơ sở khác, nhưng không nêu lý do.\nIgnis Coffee Bar bắt đầu từ thử nghiệm của một người vừa ra trường. Chủ quán nói có những biến cố không lường trước. Quán định tổ chức tiệc chia tay nhỏ ngày 15/1 rồi thanh lý đồ đạc từ 16 đến 23/1.\nCàB3 Coffee khép lại ba năm hoạt động và để ngỏ khả năng trở lại với diện mạo khác.\nBài báo nhắc rằng một quán dừng lại có thể vì mặt bằng, vận hành, đổi hướng hoặc chuyện riêng. Ba trường hợp này chưa đủ để kết luận cả ngành cà phê đang đi xuống.",
+            "idea" : "Content: phỏng vấn một chủ quán về ba khoản chi khó cắt nhất, xin phép trước khi đăng số liệu. Kinh doanh: thử dịch vụ nhỏ kết nối quán thanh lý đồ với người sắp mở quán, thu phí khi giao dịch xong. Rủi ro cần kiểm tra: chất lượng máy cũ và trách nhiệm khi thiết bị hỏng.",
+            "image" : "https://kenh14cdn.com/thumb_w/1200/203336854389633024/2027/1/1/anh-man-hinh-2027-01-01-luc-180843-17988017373512127047536-389-0-1465-2056-crop-1798801763707525074845.png",
+            "imageCredit" : "Kenh14",
+            "platforms" : [
+               "Facebook"
+            ],
+            "sources" : [
+               {
+                  "name" : "Kenh14",
+                  "url" : "https://kenh14.vn/dung-1-1-2027-hang-loat-quan-ca-phe-thong-bao-dung-hoat-dong-co-chuoi-dong-toi-3-co-so-215270101180952176.chn"
+               }
+            ],
+            "title" : "Đầu năm 2027, nhiều quán cà phê báo đóng cửa, một chuỗi dừng 3 cơ sở",
+            "type" : "Kinh doanh",
+            "what" : "Quanh ngày 1/1, một số quán cà phê đăng lời chia tay trên fanpage. Tiny Cafe dừng ba cơ sở ở Hà Nội sau ngày 31/12. CàB3 Coffee nghỉ từ 1/1, còn Ignis Coffee Bar dự kiến đóng cửa ngày 15/1.",
+            "why" : "Đây là những điểm hẹn quen của nhiều khách nên lời chia tay dễ gây tiếc nuối. Việc nhiều quán báo cùng lúc giao thừa càng khiến mọi người chú ý."
+         }
+      ]
+   },
+   {
       "date" : "2026-12-31",
       "linkedin" : [
          {
