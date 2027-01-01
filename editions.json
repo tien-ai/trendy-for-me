@@ -1,5 +1,149 @@
 [
    {
+      "date" : "2026-12-31",
+      "linkedin" : [
+         {
+            "insight" : "1. Chọn một tiệm có món viral và một tiệm có món tủ lâu năm gần bạn.\n2. Hỏi 5 khách ở mỗi nơi: đây là lần thứ mấy, và vì sao quay lại?\n3. Đọc 50 đánh giá của mỗi tiệm, đếm các câu như “lần nào cũng mua” hoặc “thử cho biết”.\n4. Insight là lý do đứng sau lần mua thứ hai.",
+            "note" : "Tỷ lệ 85,1% tính cả mua ở chi nhánh, gian bán tạm và đặt giao hàng; quay lại tận tiệm là 42,2%. Hai nhóm khách khác nhau nên đừng kết luận nhân quả.",
+            "post" : "Khách mua thử và khách mua lại có phải cùng một nhóm không?\n\nMột khảo sát 500 người tại Hàn Quốc, làm tháng 10/2026, cho thấy khoảng cách đáng chú ý:\n• 60,4% từng mua bánh hot trên mạng trong sáu tháng gần nhất\n• Chỉ 47% trong số đó mua lại\n• Với người từng sang vùng khác vì một tiệm bánh cụ thể, 85,1% có mua lại\n\nVòng đời của trend cũng ngắn đi. Lượt tìm kiếm bánh croffle năm 2020 mất 163 ngày để giảm một nửa. Bánh quy dẻo Dubai năm nay mất 17 ngày.\n\nĐiều mình rút ra: món viral giỏi tạo lần mua đầu tiên, còn món tủ mới tạo lần thứ hai. Giả thuyết của mình là khách đã bỏ công đi xa thường gắn bó sẵn, nên hai con số trên không so sánh ngang nhau hoàn toàn.\n\nNếu làm F&B, bạn sẽ đo lượt thử hay lượt quay lại trước?\n\nNguồn: Asia Economy, 30/12/2026, dẫn báo cáo của Bộ Nông nghiệp Hàn Quốc và aT\n#ConsumerInsights #FnB #MarketResearch",
+            "trend" : 1
+         },
+         {
+            "insight" : "1. Xin báo giá tiệc 50 khách từ 2 nhà hàng tiệc cưới và 2 quán lẩu hoặc quán nướng.\n2. Tách từng khoản: món ăn, chỗ, trang trí, phục vụ.\n3. Hỏi 5 người sắp cưới và 2 phụ huynh: khoản nào không thể bỏ, vì sao?\n4. Insight là khoảng lệch giữa điều cặp đôi muốn và điều cha mẹ lo.",
+            "note" : "Đây là một trường hợp, không phải số liệu thị trường. Hai mức giá khác nhau về dịch vụ đi kèm nên không so sánh ngang được.",
+            "post" : "Một quán lẩu có thể cạnh tranh với nhà hàng tiệc cưới không?\n\nỞ Lâm Nghi, Trung Quốc, một cặp đôi đãi 209 khách tại Haidilao. Tiền ăn hơn 22.000 tệ cho khoảng 40 bàn, chưa gồm rượu và thuốc lá. Trước đó, họ được một khách sạn báo giá 160.000 tệ cho 20 bàn.\n\nĐiều mình chú ý không chỉ là giá. Họ sửa thực đơn sáu, bảy lần, đổi món cho người già dễ ăn, và vẫn giữ nghi thức rước dâu. Phần bị cắt là chi phí, phần được giữ là ý nghĩa.\n\nĐiều mình rút ra: đối thủ của một ngành đôi khi đến từ ngành bên cạnh, nơi đã có sẵn chỗ ngồi, bếp và nhân viên.\n\nGiả thuyết cần kiểm chứng: khách trẻ sẵn sàng bỏ sự sang trọng nếu cha mẹ hai bên thấy khách được tiếp đón chu đáo.\n\nTheo bạn, phần nào của đám cưới là không thể cắt?\n\nNguồn: Jiupai News qua The Paper, 29/12/2026; Tencent News, 30/12/2026\n#ConsumerBehavior #FnB #BusinessModel",
+            "trend" : 2
+         },
+         {
+            "insight" : "1. Đến một điểm chụp ảnh Tết, đếm trong 1 tiếng: bao nhiêu nhóm chụp, bao nhiêu nhóm mua nước.\n2. Hỏi 5 nhóm: nếu không được chụp ảnh, bạn có ghé không?\n3. So tổng tiền họ chi cho cả buổi với phần tiền quán nhận được.\n4. Insight là phần chi tiêu quanh bức ảnh mà quán chưa phục vụ.",
+            "note" : "Nhận xét dựa trên vài người được phỏng vấn trong một buổi sáng. Xin phép chủ quán và khách trước khi quan sát hoặc chụp.",
+            "post" : "Khi AI tạo được ảnh Tết trong vài chục giây, vì sao người trẻ vẫn xếp hàng chờ chụp?\n\nTại một tiệm nước sâm hơn 50 tuổi ở Chợ Lớn, TP.HCM, có nhóm chờ khoảng 30 phút để có góc chụp. Tiệm không thu phí, khách chỉ cần mua một chai nước 30.000 đồng.\n\nMột bạn trẻ kể chi khoảng một triệu đồng trở lại cho trang phục, trang điểm và làm tóc, rồi chụp bằng điện thoại. Một bạn khác có dùng AI, nhưng thấy đi chụp ngoài trời tự nhiên và thoải mái hơn.\n\nĐiều mình rút ra: thứ được mua ở đây có thể là một buổi sáng cùng nhau, còn bức ảnh là kỷ niệm mang về.\n\nVới quán nhỏ, câu hỏi đáng đo là bao nhiêu khách chụp ảnh sẽ quay lại chỉ để uống nước. Bài báo chưa có dữ liệu này.\n\nDoanh nghiệp của bạn đang bán sản phẩm, hay bán một lý do để gặp nhau?\n\nNguồn: GenK, 30/12/2026\n#ExperienceEconomy #ConsumerInsights #GenZ",
+            "trend" : 3
+         }
+      ],
+      "note" : "Nguồn chính đăng từ ngày 29 đến 31/12/2026. Tiệm nước sâm Hữu Duyên từng nổi dịp Tết 2026 và nay đông khách trở lại; makeup “bụi tiên” là dự báo cho năm 2027, chưa phải doanh số. Phần gợi ý là ý tưởng của trang, không phải thông tin từ báo.",
+      "trends" : [
+         {
+            "art" : "food",
+            "country" : "KR",
+            "detail" : "Ngày 30/12, báo Asia Economy dẫn báo cáo về bánh ở tiệm của Bộ Nông nghiệp Hàn Quốc và cơ quan aT. Khảo sát làm hồi tháng 10 với 500 người từ 20 đến 69 tuổi.\nTrong 302 người từng mua bánh hot trên mạng, 40,7% nói phần lớn chỉ mua một lần. Họ biết tới bánh chủ yếu qua người quen giới thiệu (40,1%) và bài đăng, video ngắn (39,1%).\nBáo còn đo số ngày để lượt tìm kiếm trên Naver giảm một nửa kể từ đỉnh. Bánh croffle năm 2020 mất 163 ngày, kẹo hồ lô năm 2023 mất 54 ngày. Năm nay, bánh quy dẻo Dubai chỉ còn 17 ngày, bánh gạo bơ 10 ngày.\nTrái lại, gần một nửa số người được hỏi từng sang vùng khác vì một tiệm bánh. Trong nhóm đó, 85,1% có mua lại, tính cả quay lại tiệm, mua ở chi nhánh, gian bán tạm hoặc đặt giao hàng. Riêng quay lại tận nơi là 42,2%.\nMột giáo sư ngành tiêu dùng nhận xét món hot vẫn giúp kéo khách tới. Nhưng muốn khách trở lại, tiệm phải có những món khác đủ tốt.",
+            "idea" : "Content: làm bản đồ “hành hương tiệm bánh” ở một tỉnh, mỗi tiệm chỉ thử đúng một món tủ. Kinh doanh: bán hộp nếm thử gom món tủ của 3 tiệm trong vùng, nhận đặt trước cuối tuần. Cần kiểm tra hạn dùng và được các tiệm đồng ý trước khi bán lại.",
+            "image" : "https://news.nateimg.co.kr/orgImg/ae/2026/12/30/ae_1798614544585_598408_0.jpg",
+            "imageCredit" : "Asia Economy, qua Nate (ảnh chụp từ Instagram)",
+            "platforms" : [
+               "Instagram",
+               "YouTube"
+            ],
+            "sources" : [
+               {
+                  "name" : "Asia Economy qua Nate (30/12)",
+                  "url" : "https://news.nate.com/view/20261230n03490"
+               }
+            ],
+            "title" : "Bánh viral Hàn chỉ 47% mua lại, tiệm bánh địa phương giữ được khách",
+            "type" : "Kinh doanh",
+            "what" : "Khảo sát 500 người Hàn cho thấy 60,4% đã mua bánh hot trên mạng trong sáu tháng gần nhất, nhưng chỉ 47% trong số đó mua lại. Với nhóm từng đi tỉnh khác vì một tiệm bánh cụ thể, 85,1% có mua lại. Người Hàn gọi kiểu đi này là 빵지순례 (ppangji sullye), tức “hành hương tiệm bánh”.",
+            "why" : "Bánh theo trend nguội quá nhanh, còn tiệm có món tủ lại thành điểm du lịch. Ngày 25/12, khách xếp hàng từ rạng sáng ở tiệm Sungsimdang, thành phố Daejeon, để mua bánh kem dâu."
+         },
+         {
+            "art" : "food",
+            "country" : "CN",
+            "detail" : "Cô dâu kể với Jiupai News rằng khách sạn thì giá cao, hoặc không còn ngày phù hợp. Bạn bè gợi ý Haidilao, chuỗi lẩu nổi tiếng về phục vụ, và cha mẹ hai bên đều đồng ý.\nCặp đôi vẫn giữ các nghi thức như rước dâu. Lễ chính diễn ra ở vườn trên sân thượng trung tâm thương mại, sau đó mọi người xuống tiệm lẩu ăn tiệc.\nThực đơn được sửa sáu, bảy lần. Cỗ cưới truyền thống có cá và gà nguyên con, ở đây đổi thành cá phi lê và gà ác cuộn. Ngô được thay bằng món đậu để người già dễ ăn. Nhân viên múa mì, diễn đổi mặt nạ, còn trẻ em có trứng hấp và quà đồ chơi.\nTheo Tencent News, quán tính theo giá gọi món hằng ngày, không thu thêm phí chỗ hay phí phục vụ. Tính ra khoảng 105 tệ mỗi khách.\nĐây là câu chuyện của một cặp đôi. Con số 160.000 tệ là báo giá họ nhận được, không phải giá chung của thị trường.",
+            "idea" : "Content: tính thử một tiệc cưới 100 khách ở quán lẩu hết bao nhiêu, rồi so với nhà hàng tiệc cưới. Kinh doanh: làm gói trang trí và dẫn lễ gọn cho tiệc dưới 50 khách ở quán ăn, thử với một quán quen vào giờ vắng. Cần chốt trước với quán về chỗ ngồi, tiếng ồn và phí phát sinh.",
+            "image" : "https://imgpai.thepaper.cn/pphimage/20261230/16960f1b-a976-4a92-a066-307882bc0da9.jpg",
+            "imageCredit" : "Jiupai News, qua The Paper",
+            "platforms" : [
+               "Weibo"
+            ],
+            "sources" : [
+               {
+                  "name" : "Jiupai News qua The Paper (29/12)",
+                  "url" : "https://www.thepaper.cn/newsDetail_forward_34811335"
+               },
+               {
+                  "name" : "The Paper, bài 2 (30/12)",
+                  "url" : "https://www.thepaper.cn/newsDetail_forward_34812305"
+               },
+               {
+                  "name" : "Tencent News (30/12)",
+                  "url" : "https://news.qq.com/rain/a/20261230A0HKHG00"
+               }
+            ],
+            "title" : "Cưới ở tiệm lẩu Haidilao: 40 bàn hết 2,2 vạn tệ",
+            "type" : "Kinh doanh",
+            "what" : "Một cặp đôi ở Lâm Nghi, Sơn Đông, đãi 209 khách tại tiệm lẩu Haidilao, khoảng 40 bàn. Tiền ăn hơn 22.000 tệ, chưa gồm rượu, thuốc lá và quà tự mua. Trước đó, có khách sạn báo giá 160.000 tệ cho 20 bàn.",
+            "why" : "Chênh lệch giá quá lớn nên ai cũng muốn so sánh. Khách được ăn nóng, tự nhúng, và người lớn trong nhà cũng khen. Nhiều người xem đây là cách cưới bớt phô trương."
+         },
+         {
+            "art" : "film",
+            "country" : "VN",
+            "detail" : "Ngày 26/12, ngay sau Giáng sinh, phóng viên đã gặp nhiều nhóm mặc áo dài, sườn xám quanh Chợ Lớn. Hơn 8 giờ sáng, tiệm Hữu Duyên chưa mở cửa mà vỉa hè phía trước đã có người chụp.\nTiệm bán sâm 24 vị và mía lau củ năng theo công thức gia truyền của người Hoa. Nơi này từng nổi trên mạng dịp Tết 2026. Theo chủ tiệm, khách trẻ đông nhất khoảng 9 đến 11 giờ và 14 đến 17 giờ.\nMột bạn nữ cho biết tiền trang phục, trang điểm và làm tóc khoảng một triệu đồng trở lại, còn ảnh thì chụp bằng điện thoại. Một kỹ sư trẻ đi cùng bạn gái từ 6 giờ sáng nói ảnh làm bằng công nghệ nhìn rất khác, đi chụp ngoài trời tự nhiên và thoải mái hơn.\nBài báo không nêu tiệm bán thêm được bao nhiêu chai nhờ khách chụp ảnh.",
+            "idea" : "Content: chụp cùng một góc bằng điện thoại và bằng AI, rồi cho người xem đoán. Kinh doanh: quán nước lâu đời có thể dọn một góc chụp, tặng lượt chụp khi mua nước và cho thuê quạt giấy. Cần hỏi chủ quán, không chắn lối đi và không làm phiền hàng xóm.",
+            "image" : "https://genk.mediacdn.vn/139269124445442048/2026/12/29/r1015636-1798527481301344490211-1798533406913-17985334112691575443931.jpg",
+            "imageCredit" : "GenK",
+            "platforms" : [
+               "Mạng xã hội"
+            ],
+            "sources" : [
+               {
+                  "name" : "GenK (30/12)",
+                  "url" : "https://genk.vn/ghe-tiem-nuoc-sam-hon-50-tuoi-dang-hot-o-sai-gon-nghe-nguoi-tre-ke-chuyen-chup-anh-tet-thoi-ai-165261229154810865.chn"
+               }
+            ],
+            "title" : "Tiệm nước sâm hơn 50 tuổi ở Chợ Lớn thành phim trường ảnh Tết",
+            "type" : "Đồ uống",
+            "what" : "Tiệm nước sâm Hữu Duyên trên đường Nguyễn Trãi, TP.HCM, lại đông bạn trẻ mặc áo dài, sườn xám tới chụp ảnh Tết. Tiệm không thu phí chụp, khách chỉ cần mua một chai nước sâm 30.000 đồng. Có nhóm chờ khoảng 30 phút mới tới lượt.",
+            "why" : "Bảng hiệu cũ, chữ Hoa và xe nước inox gợi không khí phim Hong Kong xưa. Dù AI có thể tạo ảnh Tết trong chốc lát, nhiều bạn vẫn thích cả buổi đi chơi, thay đồ và tạo dáng cùng nhau."
+         },
+         {
+            "art" : "fashion",
+            "country" : "KR",
+            "detail" : "Bài đăng ngày 31/12 chia kiểu này thành năm mức để ai cũng chọn được.\nMức nổi nhất là phấn mắt duochrome, loại chuyển từ hồng sang tím nhạt hoặc từ xanh dương sang xanh lá khi đổi góc nhìn. Bài khuyên ấn nhẹ bằng đầu ngón tay thay vì quét cọ để màu lên rõ. Kế đến là phấn bạc ánh kim, đi cùng môi màu nude cho cân bằng.\nAi ngại mắt quá nổi có thể đặt điểm nhấn ở má, với phấn má hoặc phấn bắt sáng ánh hồng, ánh tím trên nền da mỏng. Cách khác là chấm chút nhũ ở đầu mắt, bọng mắt hoặc đuôi mắt.\nDễ nhất là phủ son bóng ánh xanh hoặc tím lên màu son đang dùng. Mỗi màu nền sẽ cho một hiệu ứng khác.\nBài gốc có gắn liên kết bán hàng hưởng hoa hồng, và không đưa số liệu doanh số.",
+            "idea" : "Content: dùng đúng một món có nhũ, quay khuôn mặt khi xoay dưới ba loại ánh sáng. Kinh doanh: dịch vụ chấm nhũ 10 phút tại tiệc Tết hoặc lễ hội, thử trước với nhóm bạn. Chỉ dùng loại nhũ dành riêng cho vùng mắt và hỏi khách về dị ứng.",
+            "image" : "https://www.harpersbazaar.co.kr/resources/online/thumbnail/hf/2026/12/31/1cb8c208-845f-43a6-a0cb-9197b95ec2c2.jpg",
+            "imageCredit" : "Harper's Bazaar Korea",
+            "platforms" : [
+               "Pinterest"
+            ],
+            "sources" : [
+               {
+                  "name" : "Harper's Bazaar Korea (31/12)",
+                  "url" : "https://www.harpersbazaar.co.kr/article/1915816"
+               },
+               {
+                  "name" : "Harper's Bazaar Korea về dự báo Pinterest (13/12)",
+                  "url" : "https://www.harpersbazaar.co.kr/article/1914786"
+               }
+            ],
+            "title" : "Makeup “bụi tiên”: nhũ đổi màu được dự báo nổi năm 2027",
+            "type" : "Makeup",
+            "what" : "Pixiedusted là kiểu makeup lấp lánh như vừa được rắc bụi tiên, nằm trong dự báo xu hướng 2027 của Pinterest. Harper's Bazaar Hàn Quốc gợi ý năm cách làm, từ phấn mắt đổi màu theo góc nhìn tới son bóng ánh xanh tím. Đây là dự báo toàn cầu, được báo Hàn hướng dẫn lại.",
+            "why" : "Sau thời gian dài chuộng vẻ mộc, kiểu này cho phép chơi vui hơn mà vẫn dễ thử. Chỉ cần thêm một lớp son bóng hoặc chấm nhũ ở khóe mắt là đã khác."
+         },
+         {
+            "art" : "chat",
+            "country" : "VN",
+            "detail" : "Theo Tuổi Trẻ, manifest từng là từ của năm 2024 do Từ điển Cambridge chọn. Hãng tin AFP ghi nhận hơn 110 triệu bài đăng liên quan trên TikTok toàn cầu, tính đến tháng 11/2026.\nÝ tưởng này không mới. Nó bắt nguồn từ phong trào Tư tưởng Mới ở Mỹ thế kỷ 19, rồi nổi lại nhờ cuốn Bí mật năm 2006 và TikTok sau đại dịch.\nGiới khoa học thì dè dặt. Một nghiên cứu của Đại học Queensland trên 1.023 người không thấy mối liên hệ giữa niềm tin vào manifest với thu nhập hay học vấn. Nghiên cứu cũng ghi nhận nhóm tin mạnh có xu hướng chọn đầu tư rủi ro hơn.\nRoxie Nafousi, tác giả một cuốn sách bán chạy về manifest, đã phải đóng thương hiệu nước hoa của mình. Từ chuyện đó, cô nhấn mạnh việc nghiên cứu thị trường và chuẩn bị phương án dự phòng.\nĐịnh luật Murphy ra đời năm 1949, gắn với một kỹ sư hàng không Mỹ. Bài báo xem nó như lời nhắc chuẩn bị cho rủi ro, không phải lời khuyên sống bi quan.",
+            "idea" : "Content: chia đôi khung hình, một bên là điều mình manifest, một bên là “Murphy nói gì” kèm kế hoạch dự phòng. Kinh doanh: bán file sổ kế hoạch 2027 có ba cột gồm mong muốn, rủi ro và việc làm tuần này, mở đặt trước với số lượng nhỏ. Đừng quảng cáo rằng sổ giúp đổi vận hay kiếm tiền.",
+            "image" : "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/47274749-4bef-4e99-a549-a3848b0f1e68-17984728801351136971399-23-0-468-849-crop-1798472906475832617348.png",
+            "imageCredit" : "Tuổi Trẻ",
+            "platforms" : [
+               "TikTok"
+            ],
+            "sources" : [
+               {
+                  "name" : "Tuổi Trẻ (30/12)",
+                  "url" : "https://tuoitre.vn/gen-z-ho-hao-manifest-cho-nam-2027-gen-x-y-nhac-nho-bang-dinh-luat-murphy-100261228223121617.htm"
+               }
+            ],
+            "title" : "Gen Z “manifest” cho 2027, thế hệ trước nhắc định luật Murphy",
+            "type" : "Lối sống",
+            "what" : "Cuối năm, nhiều bạn trẻ đăng video và hình về điều mình muốn có trong năm mới, từ tình yêu, công việc tới nhà xe. Manifest là hình dung và tin rằng điều mong muốn sẽ thành thật. Theo báo cáo của Google Việt Nam, từ này đứng thứ 4 trong nhóm từ vựng Gen Z có xu hướng tìm kiếm nổi bật năm 2026.",
+            "why" : "Đầu năm ai cũng muốn có cảm giác nắm được tương lai. Phía ngược lại nhắc câu của Murphy: điều gì có thể trục trặc thì sẽ trục trặc. Hai cách nghĩ trái nhau nên dễ thành chuyện để bàn."
+         }
+      ]
+   },
+   {
       "date" : "2026-12-30",
       "linkedin" : [
          {
